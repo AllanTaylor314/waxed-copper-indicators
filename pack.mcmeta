@@ -34,9 +34,9 @@
       }
     ],
     "pack_format": 46,
-    "supported_formats": { "min_inclusive": 46, "max_inclusive": 97 },
+    "supported_formats": { "min_inclusive": 46, "max_inclusive": 104},
     "min_format": 46,
-    "max_format": 97
+    "max_format": 104 
   },
   "overlays": {
     "entries": [
